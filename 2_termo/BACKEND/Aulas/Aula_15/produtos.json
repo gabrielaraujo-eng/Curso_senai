@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "nome": "martelo",
+    "quantidade": 10
+  },
+  {
+    "id": 2,
+    "nome": "Chave",
+    "quantidade": 28
+  },
+  {
+    "id": 3,
+    "nome": "Mortadela",
+    "quantidade": 250
+  }
+]
