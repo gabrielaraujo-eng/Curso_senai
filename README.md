@@ -49,7 +49,9 @@ Em LIMA, HTML e CSS são usados para organizar informação e criar interfaces m
 
 Os projetos integradores aproximam todas essas habilidades: prototipação, desenvolvimento, colaboração, documentação, versões sucessivas e apresentação de uma solução como produto.
 
-Como projeto complementar, a [Roleta do Caos](https://nagato09-dev.github.io/roleta-do-caos/) reúne HTML, CSS e JavaScript em uma roleta interativa para sortear participantes, funções e desafios em sala de aula. O [repositório](https://github.com/Nagato09-dev/roleta-do-caos) registra a implementação e a publicação no GitHub Pages.
+Como projeto complementar, a [Roleta do Caos](https://gabrielaraujo-eng.github.io/roleta-do-caos/) reúne HTML, CSS e JavaScript em uma roleta interativa para sortear participantes, funções e desafios em sala de aula. O [repositório](https://github.com/gabrielaraujo-eng/roleta-do-caos) registra a implementação e a publicação no GitHub Pages.
+
+Também como projeto complementar, o [Hackeando o Sistema](https://gabrielaraujo-eng.github.io/hackeando-o-sistema/) é um jogo de investigação digital com terminal simulado, desafios de lógica, pistas e dez operações encadeadas. O [repositório](https://github.com/gabrielaraujo-eng/hackeando-o-sistema) reúne o código e os arquivos do jogo.
 
 **Acessos:** [Back-end](./2_termo/BACKEND/) · [Banco de dados](./2_termo/BANCO_DADOS/) · [LIMA — HTML e CSS](./2_termo/LIMA/) · [Projetos](./2_termo/PROJETOS/)
 
