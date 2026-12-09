@@ -53,6 +53,8 @@ Como projeto complementar, a [Roleta do Caos](https://gabrielaraujo-eng.github.i
 
 Também como projeto complementar, o [Hackeando o Sistema](https://gabrielaraujo-eng.github.io/hackeando-o-sistema/) é um jogo de investigação digital com terminal simulado, desafios de lógica, pistas e dez operações encadeadas. O [repositório](https://github.com/gabrielaraujo-eng/hackeando-o-sistema) reúne o código e os arquivos do jogo.
 
+O [Nébula](https://gabrielaraujo-eng.github.io/nebulaSO/) é um sistema operacional web simulado, com desktop, janelas, aplicativos, explorador de arquivos, configurações, jogos e persistência local. O [repositório](https://github.com/gabrielaraujo-eng/nebulaSO) reúne sua implementação em HTML, CSS e JavaScript.
+
 **Acessos:** [Back-end](./2_termo/BACKEND/) · [Banco de dados](./2_termo/BANCO_DADOS/) · [LIMA — HTML e CSS](./2_termo/LIMA/) · [Projetos](./2_termo/PROJETOS/)
 
 ## Tecnologias e competências
