@@ -55,6 +55,8 @@ Também como projeto complementar, o [Hackeando o Sistema](https://gabrielaraujo
 
 O [Nébula](https://gabrielaraujo-eng.github.io/nebulaSO/) é um sistema operacional web simulado, com desktop, janelas, aplicativos, explorador de arquivos, configurações, jogos e persistência local. O [repositório](https://github.com/gabrielaraujo-eng/nebulaSO) reúne sua implementação em HTML, CSS e JavaScript.
 
+O [CALISTENIA](https://gabrielaraujo-eng.github.io/calistenia/) é uma plataforma local-first para avaliar habilidades, acompanhar o inventário pessoal e entender progressões de treino na calistenia. O [repositório](https://github.com/gabrielaraujo-eng/calistenia) reúne a implementação em HTML, CSS e JavaScript, com persistência local no navegador.
+
 **Acessos:** [Back-end](./2_termo/BACKEND/) · [Banco de dados](./2_termo/BANCO_DADOS/) · [LIMA — HTML e CSS](./2_termo/LIMA/) · [Projetos](./2_termo/PROJETOS/)
 
 ## Tecnologias e competências
