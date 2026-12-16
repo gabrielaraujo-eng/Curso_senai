@@ -1,153 +1,25 @@
 const base='https://github.com/gabrielaraujo-eng/Curso_senai/tree/main/';
 const data={terms:[
-  {id:'termo-1',title:'1º Termo',status:'Fundamentos',description:'Base de programação, requisitos, sistemas operacionais, redes e IoT.',areas:[
-    {id:'logica',title:'Lógica de Programação',summary:'Raciocínio algorítmico, Python, estruturas de controle, funções, interfaces gráficas e avaliações.',tags:['Python','Haskell','algoritmos'],path:'1_termo/LOGICA_PROGRAMACAO/',readme:'README.md',topics:[
-      ['fundamentos','Fundamentos','Algoritmos, variáveis, tipos de dados (`int`, `float`, `str`, `bool`) e operadores.'],
-      ['entrada-saida','Entrada e saída','Leitura com `input()` e apresentação de resultados com `print()`.'],
-      ['condicoes','Condições','Uso de `if`, `elif` e `else` para decisões.'],
-      ['repeticoes','Repetições','Uso de `for`, `while`, `range()`, `break` e `continue`.'],
-      ['colecoes','Coleções','Listas, tuplas e dicionários.'],
-      ['funcoes','Funções','Criação de rotinas com `def` e retorno com `return`.'],
-      ['codigo-limpo','Código limpo','Nomes significativos, funções pequenas, comentários de contexto e PEP 8.'],
-      ['interfaces-graficas','Interfaces gráficas','Tkinter, `ttk`, `pack`, `grid`, `Label`, `Button`, `Entry` e `messagebox`.'],
-      ['atividades-python-haskell','Atividades complementares','Exercícios em Python e Haskell, incluindo funções, recursão, condições e programação funcional.'],
-      ['projetos-e-provas','Projetos e provas','Projetos de biblioteca, elevador e cancelamento de compras, além de listas formativas e somativas.']
-    ]},
-    {id:'requisitos',title:'Levantamento de Requisitos',summary:'Necessidades, requisitos funcionais e não funcionais, elicitação, UML, especificação e prototipação.',tags:['UML','documentação','protótipos'],path:'1_termo/LEVANTAMENtO_REQUISITOS/',readme:'README.md',topics:[
-      ['requisitos-funcionais','Requisitos funcionais','Descrever as funções, serviços e comportamentos que o sistema deve oferecer.'],
-      ['requisitos-nao-funcionais','Requisitos não funcionais','Definir qualidade, segurança, desempenho, usabilidade, compatibilidade e restrições.'],
-      ['elicitacao','Elicitação','Utilizar entrevistas e brainstorming para compreender o negócio e as necessidades dos stakeholders.'],
-      ['modelagem-uml','Modelagem UML','Representar atores, processos e interações com casos de uso, atividades e sequências UML.'],
-      ['especificacao','Especificação','Organizar escopo, requisitos RF/RNF, regras e diagramas em um documento técnico.'],
-      ['validacao','Validação','Conferir se os requisitos são claros, completos, consistentes e verificáveis.'],
-      ['prototipacao','Prototipação','Criar wireframes de baixa fidelidade e protótipos visuais de alta fidelidade para reduzir retrabalho.']
-    ]},
-    {id:'sistemas',title:'Sistemas Operacionais',summary:'Processos, memória, arquivos, comandos, permissões, segurança e administração de ambientes.',tags:['Windows','Linux','infraestrutura'],path:'1_termo/SISTEMAS_OPERACIONAIS/',readme:'README.md',topics:[
-      ['processos-threads','Processos e threads','Estados de processos, escalonamento, concorrência e execução de tarefas.'],
-      ['memoria','Memória','Memória virtual, paginação, segmentação e alocação dinâmica.'],
-      ['arquivos','Arquivos','Diretórios, permissões, metadados, journaling e organização do armazenamento.'],
-      ['entrada-saida','Entrada e saída','Drivers, interrupções, buffering e spooling.'],
-      ['windows','Windows','PowerShell/CMD, processos, serviços, rede, permissões, UAC, Defender e BitLocker.'],
-      ['linux','Linux','Bash, processos, `systemctl`, permissões POSIX, `sudo`, `apt`, `ufw` e logs.'],
-      ['seguranca','Segurança','Malware, exploits, menor privilégio, firewall, hardening, atualizações e auditoria.'],
-      ['atividades-e-registros','Atividades e registros','Folhas de atividades, avaliações, relatórios técnicos e certificados disponíveis na pasta `SOP/`.']
-    ]},
-    {id:'iot',title:'Arquitetura de Redes e IoT',summary:'Infraestrutura de redes, dispositivos embarcados e comunicação entre sensores, atuadores e serviços.',tags:['Arduino','ESP32','MQTT'],path:'1_termo/ARQUITETURA_IOT/',readme:'README.md',topics:[
-      ['ativos-rede','Ativos de rede','Função de switches, roteadores, pontos de acesso e modems.'],
-      ['passivos-rede','Passivos de rede','Cabos, racks, patch panels, calhas e conectores como suporte físico da transmissão.'],
-      ['cabeamento-rj45','Cabeamento e RJ45','Conector RJ45 e noções de padrões EIA/TIA 568A e 568B.'],
-      ['arduino','Arduino','Uso de microcontroladores para prototipação e automação.'],
-      ['esp32','ESP32','Microcontrolador com Wi-Fi 2,4 GHz e Bluetooth, incluindo comunicação serial e drivers.'],
-      ['sensores','Sensores','Leitura de grandezas físicas com sensores analógicos e digitais, como LDR, DHT, PIR e ultrassônico.'],
-      ['atuadores','Atuadores','Acionamento de LEDs, buzzers, servomotores e relés.'],
-      ['mqtt','MQTT','Comunicação leve no modelo Publish/Subscribe com broker, tópicos, publicação e inscrição.']
-    ]}
-  ]},
-  {id:'termo-2',title:'2º Termo',status:'Concluído',description:'Programação aplicada, persistência, banco de dados, interfaces e projetos.',areas:[
-    {id:'backend',title:'Back-end',summary:'JavaScript, Node.js, módulos, arquivos, JSON, persistência, CRUD/READ, testes e POO.',tags:['JavaScript','Node.js','JSON'],path:'2_termo/BACKEND/',readme:'README.md',topics:[
-      ['javascript-node','JavaScript e Node.js','Primeiros programas, variáveis, operações e saída no Node.js; strings, IMC e entrada de dados.'],
-      ['funcoes-modulos','Funções, módulos e npm','Atividades, exercícios, dependências e organização de responsabilidades em arquivos.'],
-      ['arquivos-json','Arquivos JSON','Leitura, gravação e persistência em arquivos JSON nas aulas 13 e 14.'],
-      ['read-testes','READ e testes','Projeto READ, laboratório de leitura, testes e relatórios.'],
-      ['javascript-evolution','JavaScript Evolution','Aula 20 com 20 exercícios e sistema de estoque persistido em JSON.'],
-      ['desafios','Desafios aplicados','Desafios avançados de produção, estoque e manutenção.'],
-      ['crud-somativas','Somativas e recuperação','Exercícios sobre produção, compra, qualidade, temperatura, ciclos, medições, estoque, eficiência e manutenção.'],
-      ['poo-relacionamentos','POO e relacionamentos','Associação, agregação, composição, relacionamentos entre objetos e orientação a objetos.'],
-      ['dart','Atividade complementar em DART','Projeto introdutório em DART registrado na pasta de atividades complementares.']
-    ]},
-    {id:'banco',title:'Banco de Dados',summary:'Modelagem relacional, SQL, dicionário de dados, transações e integridade referencial.',tags:['MER','DER','SQL','MySQL'],path:'2_termo/BANCO_DADOS/',readme:'README_BANCO_DADOS.md',topics:[
-      ['configuracao','Introdução e configuração','Introdução, configuração e modelo conceitual do SmartCoffee.'],
-      ['mer-der','MER e DER','Modelagem entidade-relacionamento, diagrama entidade-relacionamento e cardinalidade.'],
-      ['dicionario-modelo','Dicionário e modelos','Dicionário de dados e modelos SmartCoffee e Hotel.'],
-      ['ddl','DDL','Criação da estrutura física do banco de dados.'],
-      ['dml','DML','Inserção, alteração, exclusão e desafios com comandos SQL.'],
-      ['dql','DQL','Filtros, ordenação e consultas.'],
-      ['tcl-integridade','TCL e integridade','Transações, chaves, restrições e integridade referencial.'],
-      ['biblioteca-senai','Biblioteca SENAI','Revisão com DDL, DML, DQL, chaves e empréstimos.'],
-      ['avaliacoes-recuperacao','Avaliações e recuperação','Oficina de Veículos, Banco de Dados 360 e recuperação RetroGame.']
-    ]},
-    {id:'lima',title:'LIMA — Linguagens de Marcação',summary:'HTML5, CSS3, semântica, tipografia, wireframes, Figma, identidade visual e responsividade.',tags:['HTML5','CSS3','Figma'],path:'2_termo/LIMA/',readme:'README_LIMA.md',topics:[
-      ['html-inicial','HTML inicial','Primeiras páginas HTML e exercícios iniciais.'],
-      ['paginas-equipe','Páginas e equipe','Primeira página web e página de equipe.'],
-      ['informacoes-imagens','Informações e imagens','Organização de informações e imagens.'],
-      ['semantica-tipografia','Semântica e tipografia','HTML semântico, tipografia, layout e currículo.'],
-      ['css-seletores','CSS e seletores','CSS inline, interno e externo e seletores.'],
-      ['listas-links','Listas e links','Listas HTML e links de suporte.'],
-      ['wireframes-figma','Wireframes e Figma','Wireframes, Figma e identidade visual.'],
-      ['smartcoffee','SmartCoffee','Página do SmartCoffee.'],
-      ['devsolutions','DevSolutions','Páginas de início, equipe, memes e imagens.'],
-      ['avaliacoes-techfest','Avaliações e TechFest','Página avaliativa, Nostalgia Play e recuperação TechFest com navegação e programação.']
-    ]},
-    {id:'projetos',title:'Projetos integradores',summary:'Páginas, jogos, protótipos, trabalhos em grupo e versões sucessivas.',tags:['HTML','CSS','JavaScript','projetos'],path:'2_termo/PROJETOS/',readme:'README_PROJETOS.md',topics:[
-      ['aulas-prototipos','Aulas e protótipos','Imagens, slogan, protótipo, páginas de teste e site do projeto em grupo.'],
-      ['smartcoffee-projeto','SmartCoffee','Página do SmartCoffee desenvolvida no percurso de projetos.'],
-      ['projetos-individuais','Projetos individuais','5hNoBanheiro, RPG, SuperMauricio, cassino, chess, clicker, jaco, primeiraPessoa, probabilidade e tower.'],
-      ['versoes-testes','Versões e testes','Mudanças de interface, mecânicas, organização de código, testes e tentativas sucessivas.'],
-      ['competencias-projeto','Competências praticadas','Levantamento de ideias, páginas e scripts, prototipação, identidade visual, jogos, responsividade, colaboração e versionamento.']
-    ]}
-  ]}
-]};
-
-const el=id=>document.getElementById(id);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const allAreas=()=>data.terms.flatMap(term=>term.areas.map(area=>({...area,term})));
-const findTerm=id=>data.terms.find(term=>term.id===id);
-const findArea=(term,id)=>term?.areas.find(area=>area.id===id);
-const findTopic=(area,id)=>area?.topics.map(([slug,title,summary])=>({slug,title,summary})).find(topic=>topic.slug===id);
-const pathFor=(term,area,topic)=>`#${term.id}/${area.id}${topic?`/${topic.slug}`:''}`;
-const githubPath=path=>base+path;
-
-function breadcrumbs(items){
-  el('breadcrumbs').innerHTML=items.map((item,index)=>index<items.length-1?`<a href="${item.href||'#'}">${esc(item.label)}</a><span aria-hidden="true">/</span>`:`<span aria-current="page">${esc(item.label)}</span>`).join('');
-}
-function renderTree(current=''){
-  el('tree').innerHTML=data.terms.map(term=>`<section class="tree-group"><a class="tree-label tree-term" data-go="${term.id}" href="#${term.id}">${esc(term.title)} <span>${esc(term.status)}</span></a><div class="tree-areas">${term.areas.map(area=>`<div class="tree-area"><a class="tree-link" data-go="${term.id}/${area.id}" href="#${term.id}/${area.id}">${esc(area.title)}</a><div class="tree-topics">${area.topics.map(([slug,title])=>`<a class="tree-topic" data-go="${term.id}/${area.id}/${slug}" href="#${term.id}/${area.id}/${slug}">${esc(title)}</a>`).join('')}</div></div>`).join('')}</div></section>`).join('');
-  document.querySelectorAll('[data-go]').forEach(node=>node.classList.toggle('active',node.dataset.go===current));
-}
-function card(term,area){return `<article class="card"><span class="eyebrow">${esc(term.title)}</span><h3><a href="${pathFor(term,area)}">${esc(area.title)}</a></h3><p>${esc(area.summary)}</p><div class="meta">${area.tags.map(tag=>`<span class="tag">${esc(tag)}</span>`).join('')}</div><a class="text-link" href="${pathFor(term,area)}">Ver disciplina e conteúdos →</a></article>`}
-function home(){
-  breadcrumbs([{label:'Formação acadêmica'}]);
-  el('view').innerHTML=`<div class="hero"><span class="eyebrow">Curso Técnico em Desenvolvimento de Sistemas</span><h1>Uma formação registrada como documentação.</h1><p>Explore termos, disciplinas, assuntos, atividades e projetos desenvolvidos por Gabriel Lúcio de Araújo no SENAI. Cada assunto tem uma rota própria para facilitar estudo, revisão e acesso direto ao acervo real.</p><div class="hero-actions"><a class="button primary" href="#termo-1">Começar pelo 1º Termo</a><a class="button" href="#termo-2">Abrir o 2º Termo</a><a class="button" href="${base}">Abrir acervo no GitHub ↗</a></div></div><div class="section-head"><h2>Trajetória acadêmica</h2><span class="muted">${data.terms.length} termos · ${allAreas().length} disciplinas</span></div><div class="term-grid">${data.terms.map(term=>`<article class="card term-card"><span class="eyebrow">${esc(term.status)}</span><h3><a href="#${term.id}">${esc(term.title)}</a></h3><p>${esc(term.description)}</p><div class="meta">${term.areas.map(area=>`<span class="tag">${esc(area.title)}</span>`).join('')}</div><a class="text-link" href="#${term.id}">Explorar termo →</a></article>`).join('')}</div>`;
-}
-function termView(term){
-  breadcrumbs([{label:'Formação acadêmica',href:'#'},{label:term.title}]);
-  el('view').innerHTML=`<div class="detail"><span class="eyebrow">${esc(term.status)}</span><h1>${esc(term.title)}</h1><p class="lead">${esc(term.description)}</p><div class="section-head"><h2>Disciplinas registradas</h2><span class="muted">${term.areas.length} disciplinas</span></div><div class="term-grid">${term.areas.map(area=>card(term,area)).join('')}</div></div>`;
-}
-function areaView(term,area){
-  breadcrumbs([{label:'Formação acadêmica',href:'#'},{label:term.title,href:`#${term.id}`},{label:area.title}]);
-  el('view').innerHTML=`<div class="detail"><span class="eyebrow">${esc(term.title)} · disciplina</span><h1>${esc(area.title)}</h1><p class="lead">${esc(area.summary)}</p><div class="detail-grid"><article><div class="section-head compact"><h2>Conteúdos e assuntos</h2><span class="muted">${area.topics.length} registros</span></div><div class="topic-list">${area.topics.map(([slug,title,summary],i)=>`<a class="topic-row" href="${pathFor(term,area,{slug})}"><span class="topic-number">${String(i+1).padStart(2,'0')}</span><span><strong>${esc(title)}</strong><small>${esc(summary)}</small></span><span aria-hidden="true">→</span></a>`).join('')}</div></article><aside><h2>Referências</h2><div class="meta">${area.tags.map(tag=>`<span class="tag">${esc(tag)}</span>`).join('')}</div><div class="resource-list"><a href="${githubPath(area.path)}">Abrir pasta da disciplina ↗</a><a href="${githubPath(area.path+area.readme)}">Abrir README da disciplina ↗</a></div></aside></div></div>`;
-}
-function topicView(term,area,topic){
-  const topics=area.topics.map(([slug,title,summary])=>({slug,title,summary}));
-  const index=topics.findIndex(item=>item.slug===topic.slug); const previous=topics[index-1]; const next=topics[index+1];
-  breadcrumbs([{label:'Formação acadêmica',href:'#'},{label:term.title,href:`#${term.id}`},{label:area.title,href:`#${term.id}/${area.id}`},{label:topic.title}]);
-  el('view').innerHTML=`<div class="detail topic-detail"><span class="eyebrow">${esc(area.title)} · assunto ${index+1} de ${topics.length}</span><h1>${esc(topic.title)}</h1><p class="lead">${esc(topic.summary)}</p><div class="detail-grid"><article><h2>Registro do conteúdo</h2><p>${esc(topic.summary)}</p><p class="muted">Este assunto está documentado no README e no acervo da disciplina. Use os caminhos abaixo para consultar os materiais reais relacionados a este registro.</p><div class="resource-list"><a href="${githubPath(area.path+area.readme)}#${topic.slug}">Consultar registro no README ↗</a><a href="${githubPath(area.path)}">Abrir pasta da disciplina ↗</a></div></article><aside><h2>Navegação do conteúdo</h2><div class="topic-progress"><span style="width:${((index+1)/topics.length)*100}%"></span></div><p class="muted">${index+1} de ${topics.length}</p><a class="button full" href="#${term.id}/${area.id}">Índice da disciplina</a></aside></div><nav class="content-nav" aria-label="Conteúdos relacionados">${previous?`<a href="${pathFor(term,area,previous)}"><small>Anterior</small><strong>← ${esc(previous.title)}</strong></a>`:'<span></span>'}${next?`<a class="next" href="${pathFor(term,area,next)}"><small>Próximo</small><strong>${esc(next.title)} →</strong></a>`:'<span></span>'}</nav></div>`;
-}
-function search(query){
-  const needle=query.trim().toLowerCase();
-  const results=[];
-  data.terms.forEach(term=>term.areas.forEach(area=>area.topics.forEach(([slug,title,summary])=>{const hay=[term.title,area.title,area.summary,area.tags.join(' '),title,summary].join(' ').toLowerCase();if(hay.includes(needle))results.push({term,area,slug,title,summary})})));
-  breadcrumbs([{label:'Formação acadêmica',href:'#'},{label:'Pesquisa'}]);
-  el('view').innerHTML=`<div class="search-results"><span class="eyebrow">Pesquisa global</span><h1>Resultados para “${esc(query)}”</h1><p class="muted">${results.length} assunto(s) encontrado(s) em disciplinas e termos.</p><div class="result-list">${results.map(result=>`<a class="card result-card" href="${pathFor(result.term,result.area,{slug:result.slug})}"><span class="eyebrow">${esc(result.term.title)} · ${esc(result.area.title)}</span><h3>${esc(result.title)}</h3><p>${esc(result.summary)}</p><span class="text-link">Abrir assunto →</span></a>`).join('')||'<div class="empty">Nenhum conteúdo correspondeu à busca. Tente o nome de uma disciplina, assunto, tecnologia ou projeto.</div>'}</div></div>`;
-}
+{id:'termo-1',title:'Termo 1',status:'Fundamentos',description:'Base de programação, requisitos, sistemas operacionais, redes e IoT.',areas:[
+{id:'logica',title:'Lógica de programação',summary:'Algoritmos, variáveis, estruturas de decisão e repetição, coleções e funções.',tags:['Python','Haskell','algoritmos'],path:'1_termo/LOGICA_PROGRAMACAO/'},
+{id:'requisitos',title:'Levantamento de requisitos',summary:'Necessidades, requisitos funcionais e não funcionais, entrevistas, UML e prototipação.',tags:['UML','documentação','protótipos'],path:'1_termo/LEVANTAMENtO_REQUISITOS/'},
+{id:'sistemas',title:'Sistemas operacionais',summary:'Processos, memória, arquivos, usuários, permissões, comandos, logs e segurança.',tags:['Windows','Linux','infraestrutura'],path:'1_termo/SISTEMAS_OPERACIONAIS/'},
+{id:'iot',title:'Arquitetura, redes e IoT',summary:'Cabeamento, dispositivos, Arduino, ESP32, sensores, atuadores e MQTT.',tags:['Arduino','ESP32','MQTT'],path:'1_termo/ARQUITETURA_IOT/'}]},
+{id:'termo-2',title:'Termo 2',status:'Concluído',description:'Programação aplicada, persistência, banco de dados, interfaces e projetos.',areas:[
+{id:'backend',title:'Back-end',summary:'JavaScript, Node.js, módulos, arquivos, JSON, persistência, CRUD/READ e POO.',tags:['JavaScript','Node.js','JSON'],path:'2_termo/BACKEND/',topics:['Aulas 1 a 4, 10 a 15 e 20','Leitura e gravação de arquivos','CRUD/READ e testes','Orientação a objetos','Desafios, somativas e recuperação'],code:'const produtos = carregarProdutos();\nsalvarProdutos(produtos);',links:[['README da área',base+'2_termo/BACKEND/README.md']]},
+{id:'banco',title:'Banco de Dados',summary:'Modelagem relacional, SQL, dicionário de dados, transações e integridade referencial.',tags:['MER','DER','SQL','MySQL'],path:'2_termo/BANCO_DADOS/',topics:['SmartCoffee, Hotel e Oficina de Veículos','DDL, DML, DQL e TCL','Biblioteca SENAI','Recuperação RetroGame','Banco de Dados 360'],links:[['README da área',base+'2_termo/BANCO_DADOS/README_BANCO_DADOS.md']]},
+{id:'lima',title:'LIMA — Linguagens de Marcação',summary:'HTML, CSS, semântica, layouts, wireframes, Figma e identidade visual.',tags:['HTML5','CSS3','Figma'],path:'2_termo/LIMA/',topics:['Aulas 1 a 12','SmartCoffee e DevSolutions','Atividades somativas','Recuperação TechFest'],links:[['README da área',base+'2_termo/LIMA/README_LIMA.md']]},
+{id:'projetos',title:'Projetos integradores',summary:'Páginas, jogos, protótipos, trabalhos em grupo e versões sucessivas.',tags:['HTML','CSS','JavaScript','projetos'],path:'2_termo/PROJETOS/',topics:['Aethra Online','SuperMauricio e Xadrez','Clicker, Tower e Probabilidade','5h no Banheiro, Cassino e Jaco'],links:[['README da área',base+'2_termo/PROJETOS/README_PROJETOS.md']]}
+]}]};
+const byId=id=>data.terms.flatMap(t=>t.areas.map(a=>({...a,term:t}))).find(x=>x.id===id);
+const el=id=>document.getElementById(id); const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function pathFor(t,a){return `#${t.id}/${a.id}`}
+function renderTree(){el('tree').innerHTML=data.terms.map(t=>`<div class="tree-group"><div class="tree-label">${t.title} · ${t.status}</div>${t.areas.map(a=>`<div class="sub"><button data-go="${pathFor(t,a)}">${esc(a.title)}</button></div>`).join('')}</div>`).join('');document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{location.hash=b.dataset.go;closeMenu()})}
+function breadcrumbs(items){el('breadcrumbs').innerHTML=items.map((x,i)=>i<items.length-1?`<a href="${x.href||'#'}">${esc(x.label)}</a> <span>/</span> `:`<span>${esc(x.label)}</span>`).join('')}
+function home(){breadcrumbs([{label:'Formação acadêmica'}]);el('view').innerHTML=`<div class="hero"><span class="eyebrow">Curso Técnico em Desenvolvimento de Sistemas</span><h1>Uma formação registrada como documentação.</h1><p>Explore os termos, áreas, conteúdos, atividades e projetos desenvolvidos por Gabriel Lúcio de Araújo no SENAI. Esta página é orientada por dados para receber novos conteúdos sem reconstruir a interface.</p><div class="hero-actions"><a class="button primary" href="#termo-2">Explorar o Termo 2</a><a class="button" href="https://github.com/gabrielaraujo-eng/Curso_senai">Abrir acervo no GitHub</a></div></div><div class="section-head"><h2>Trajetória acadêmica</h2><span class="muted">2 termos registrados</span></div><div class="term-grid">${data.terms.map(t=>`<div class="card"><span class="eyebrow">${esc(t.status)}</span><h3><a href="#${t.id}">${esc(t.title)}</a></h3><p>${esc(t.description)}</p><div class="meta">${t.areas.map(a=>`<span class="tag">${esc(a.title)}</span>`).join('')}</div></div>`).join('')}</div>`}
+function termView(t){breadcrumbs([{label:'Formação acadêmica',href:'#'},{label:t.title}]);el('view').innerHTML=`<div class="detail"><span class="eyebrow">${esc(t.status)}</span><h1>${esc(t.title)}</h1><p class="lead">${esc(t.description)}</p><div class="section-head"><h2>Áreas registradas</h2><span class="muted">${t.areas.length} áreas</span></div><div class="term-grid">${t.areas.map(a=>`<div class="card"><span class="eyebrow">${esc(t.title)}</span><h3><a href="#${t.id}/${a.id}">${esc(a.title)}</a></h3><p>${esc(a.summary)}</p><div class="meta">${a.tags.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div></div>`).join('')}</div></div>`}
+function areaView(t,a){breadcrumbs([{label:'Formação acadêmica',href:'#'},{label:t.title,href:'#'+t.id},{label:a.title}]);el('view').innerHTML=`<div class="detail"><span class="eyebrow">${esc(t.title)} · ${esc(a.path)}</span><h1>${esc(a.title)}</h1><p class="lead">${esc(a.summary)}</p><div class="detail-grid"><article><h2>Conteúdos estudados</h2><ul>${(a.topics||['Conteúdos registrados no acervo do curso.']).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${a.code?`<h2>Exemplo relacionado</h2><pre class="code"><button class="copy">Copiar</button><code>${esc(a.code)}</code></pre>`:''}<h2>Projetos e atividades</h2><p>Consulte os arquivos, exercícios, avaliações e projetos relacionados diretamente no acervo do curso.</p></article><aside><h2>Referências</h2><div class="meta">${a.tags.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div><div class="resource-list"><a href="${base+a.path}">Abrir pasta da área ↗</a>${(a.links||[]).map(x=>`<a href="${x[1]}">${esc(x[0])} ↗</a>`).join('')}</div></aside></div></div>`;const c=document.querySelector('.copy');if(c)c.onclick=()=>{navigator.clipboard.writeText(a.code);c.textContent='Copiado'} }
+function search(q){const needle=q.trim().toLowerCase();const results=data.terms.flatMap(t=>t.areas.map(a=>({t,a}))).filter(({t,a})=>[t.title,t.description,a.title,a.summary,a.tags.join(' '),(a.topics||[]).join(' ')].join(' ').toLowerCase().includes(needle));breadcrumbs([{label:'Formação acadêmica',href:'#'},{label:'Pesquisa'}]);el('view').innerHTML=`<div class="search-results"><span class="eyebrow">Pesquisa global</span><h1>Resultados para “${esc(q)}”</h1><p class="muted">${results.length} resultado(s) encontrados em termos e áreas.</p><div class="result-list">${results.map(({t,a})=>`<div class="card" data-go="${pathFor(t,a)}"><span class="eyebrow">${esc(t.title)}</span><h3>${esc(a.title)}</h3><p>${esc(a.summary)}</p><div class="meta">${a.tags.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div></div>`).join('')||'<div class="empty">Nenhum conteúdo correspondeu à busca. Tente outra palavra-chave.</div>'}</div></div>`;document.querySelectorAll('.result-list [data-go]').forEach(x=>x.onclick=()=>location.hash=x.dataset.go)}
 function closeMenu(){el('sidebar').classList.remove('open');el('scrim').classList.remove('show')}
-function render(){
-  const raw=decodeURIComponent(location.hash.slice(1));
-  if(!raw){renderTree('');home();return}
-  if(raw.startsWith('search/')){renderTree('');search(raw.slice(7));return}
-  const [termId,areaId,topicId]=raw.split('/'); const term=findTerm(termId);
-  if(!term){renderTree('');home();return}
-  const area=findArea(term,areaId);
-  if(!area){renderTree(term.id);termView(term);return}
-  if(!topicId){renderTree(`${term.id}/${area.id}`);areaView(term,area);return}
-  const topic=findTopic(area,topicId);
-  if(!topic){renderTree(`${term.id}/${area.id}`);areaView(term,area);return}
-  renderTree(raw);topicView(term,area,topic);
-  closeMenu();
-}
-
-el('search').addEventListener('keydown',event=>{if(event.key==='Enter'&&event.target.value.trim())location.hash=`search/${encodeURIComponent(event.target.value.trim())}`});
-el('themeToggle').addEventListener('click',()=>{const dark=document.documentElement.dataset.theme==='dark';document.documentElement.dataset.theme=dark?'':'dark';localStorage.setItem('formation-theme',dark?'light':'dark')});
-if(localStorage.getItem('formation-theme')==='dark')document.documentElement.dataset.theme='dark';
-el('menuToggle').addEventListener('click',()=>{el('sidebar').classList.add('open');el('scrim').classList.add('show')});
-el('closeMenu').addEventListener('click',closeMenu);el('scrim').addEventListener('click',closeMenu);window.addEventListener('hashchange',render);render();
+function render(){const raw=location.hash.slice(1);if(!raw){home();return}if(raw.startsWith('search/')){search(decodeURIComponent(raw.slice(7)));return}const [tid,aid]=raw.split('/');const t=data.terms.find(x=>x.id===tid);if(!t){home();return}if(!aid){termView(t);return}const a=t.areas.find(x=>x.id===aid);a?areaView(t,a):termView(t);document.querySelectorAll('[data-go]').forEach(x=>x.classList.toggle('active',x.dataset.go===raw))}
+el('search').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.value.trim())location.hash='search/'+encodeURIComponent(e.target.value.trim())});el('themeToggle').onclick=()=>{const dark=document.documentElement.dataset.theme==='dark';document.documentElement.dataset.theme=dark?'':'dark';localStorage.setItem('formation-theme',dark?'light':'dark')};if(localStorage.getItem('formation-theme')==='dark')document.documentElement.dataset.theme='dark';el('menuToggle').onclick=()=>{el('sidebar').classList.add('open');el('scrim').classList.add('show')};el('closeMenu').onclick=closeMenu;el('scrim').onclick=closeMenu;renderTree();window.addEventListener('hashchange',render);render();
