@@ -16,7 +16,7 @@
 ![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/Curso_senai)
 ![Deploy Status](https://github.com/gabrielaraujo-eng/Curso_senai/actions/workflows/pages.yml/badge.svg)
 
-Este repositório acompanha minha evolução desde os primeiros exercícios de lógica até o desenvolvimento de aplicações, páginas web, bancos de dados e projetos integradores. Aqui estão reunidos códigos, atividades, avaliações, relatórios, protótipos, materiais de aula e experimentos que mostram não apenas o resultado, mas também o processo de aprendizagem.
+Este repositório registra o percurso completo do curso até o encerramento das aulas deste ano, dos primeiros exercícios de lógica ao desenvolvimento de aplicações, páginas web, bancos de dados e projetos integradores. Aqui estão reunidos códigos, atividades, avaliações, relatórios, protótipos, materiais de aula e experimentos que mostram não apenas o resultado, mas também o processo de aprendizagem.
 
 ## Por onde começar
 
@@ -41,21 +41,13 @@ O termo se completa com arquitetura de redes e IoT, incluindo cabeamento, dispos
 
 ### 2º termo — quando o conhecimento vira aplicação
 
-No segundo termo, os conteúdos começam a se conectar. O back-end introduz a execução de JavaScript com Node.js, organização em módulos, manipulação de arquivos, dependências, processamento assíncrono, requisições HTTP, respostas, JSON, rotas e regras de negócio. Os exercícios e desafios registram a construção de soluções para situações como estoque, produção, manutenção, logística e oficina.
+O segundo termo foi concluído com a integração entre programação, persistência, banco de dados, interfaces e projetos. Em Back-end, o estudo avançou de JavaScript e Node.js para módulos, dependências, leitura e gravação de arquivos, JSON, persistência local, CRUD/READ, testes, orientação a objetos e relacionamentos entre objetos. As aulas, avaliações e recuperações usam cenários de produção, estoque, manutenção, logística, oficina, sensores, materiais e orçamento. O acervo também registra a sequência JavaScript Evolution até a aula 20 e uma atividade complementar em DART.
 
-O banco de dados desenvolve o caminho entre uma necessidade e uma estrutura persistente. A modelagem trabalha entidades, atributos, relacionamentos, MER, DER, chaves e cardinalidades; a implementação avança para dicionário de dados, SQL, DDL, tipos, restrições e criação de estruturas físicas. Os projetos SmartCoffee, Hotel e Oficina de Veículos ajudam a transformar esses conceitos em decisões concretas.
+Em Banco de Dados, a formação percorreu configuração, MER, DER, dicionário de dados, modelos lógicos, DDL, DML, DQL, TCL, transações, restrições, chaves e integridade referencial. Os exercícios trabalham SmartCoffee, Hotel, Oficina de Veículos, Biblioteca SENAI e RetroGame, além das avaliações e da recuperação.
 
-Em LIMA, HTML e CSS são usados para organizar informação e criar interfaces mais claras. A prática envolve semântica, tipografia, imagens, navegação, formulários, layouts, folhas de estilo e identidade visual. O projeto DevSolutions, as atividades avaliativas e as páginas do SmartCoffee mostram a evolução de exercícios individuais para conjuntos de páginas mais completos.
+Em LIMA, HTML5 e CSS3 foram usados para construir páginas com semântica, tipografia, imagens, navegação, formulários, layouts, wireframes, Figma e identidade visual. O material final inclui as aulas 1 a 12, SmartCoffee, DevSolutions, atividades somativas e a recuperação TechFest.
 
-Os projetos integradores aproximam todas essas habilidades: prototipação, desenvolvimento, colaboração, documentação, versões sucessivas e apresentação de uma solução como produto.
-
-Como projeto complementar, a [Roleta do Caos](https://gabrielaraujo-eng.github.io/roleta-do-caos/) reúne HTML, CSS e JavaScript em uma roleta interativa para sortear participantes, funções e desafios em sala de aula. O [repositório](https://github.com/gabrielaraujo-eng/roleta-do-caos) registra a implementação e a publicação no GitHub Pages.
-
-Também como projeto complementar, o [Hackeando o Sistema](https://gabrielaraujo-eng.github.io/hackeando-o-sistema/) é um jogo de investigação digital com terminal simulado, desafios de lógica, pistas e dez operações encadeadas. O [repositório](https://github.com/gabrielaraujo-eng/hackeando-o-sistema) reúne o código e os arquivos do jogo.
-
-O [Nébula](https://gabrielaraujo-eng.github.io/nebulaSO/) é um sistema operacional web simulado, com desktop, janelas, aplicativos, explorador de arquivos, configurações, jogos e persistência local. O [repositório](https://github.com/gabrielaraujo-eng/nebulaSO) reúne sua implementação em HTML, CSS e JavaScript.
-
-O [CALISTENIA](https://gabrielaraujo-eng.github.io/calistenia/) é uma plataforma local-first para avaliar habilidades, acompanhar o inventário pessoal e entender progressões de treino na calistenia. O [repositório](https://github.com/gabrielaraujo-eng/calistenia) reúne a implementação em HTML, CSS e JavaScript, com persistência local no navegador.
+Os projetos integradores reúnem protótipos, páginas e jogos em versões sucessivas. O acervo inclui Aethra Online, SuperMauricio, Xadrez, Clicker, 5h no Banheiro, Cassino, Jaco, Primeira Pessoa, Probabilidade e Tower, além de trabalhos em grupo e experiências publicadas no portfólio.
 
 **Acessos:** [Back-end](./2_termo/BACKEND/) · [Banco de dados](./2_termo/BANCO_DADOS/) · [LIMA — HTML e CSS](./2_termo/LIMA/) · [Projetos](./2_termo/PROJETOS/)
 
