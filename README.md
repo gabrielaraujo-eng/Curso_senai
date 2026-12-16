@@ -26,6 +26,7 @@ Quem prefere navegar diretamente pelos arquivos pode começar pelos resumos abai
 
 - [Resumo do 1º termo](./1_termo/README.md), com a base de programação, requisitos, sistemas operacionais, redes e IoT.
 - [Resumo do 2º termo](./2_termo/README.md), com a evolução para back-end, banco de dados, interfaces web e projetos.
+- [Documentação interativa da formação](./formacao/), com navegação por termos, áreas, busca e links para o acervo.
 
 ## A formação registrada aqui
 

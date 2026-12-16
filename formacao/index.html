@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Documentação acadêmica de Gabriel Lúcio de Araújo no curso Técnico em Desenvolvimento de Sistemas do SENAI.">
+  <title>Formação acadêmica · Gabriel Lúcio de Araújo</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="brand-mark">GA</span><div><strong>Formação acadêmica</strong><small>SENAI · documentação</small></div></div>
+      <button class="close-menu" id="closeMenu" aria-label="Fechar menu">×</button>
+      <nav aria-label="Navegação da formação"><div id="tree" class="tree"></div></nav>
+      <a class="back-profile" href="https://github.com/gabrielaraujo-eng">← Voltar ao perfil</a>
+    </aside>
+    <div class="scrim" id="scrim"></div>
+    <main id="conteudo" class="content">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+        <div class="search-wrap"><label for="search">Pesquisar na formação</label><input id="search" type="search" placeholder="disciplina, conteúdo, tecnologia ou projeto" autocomplete="off"></div>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema">◐</button>
+      </header>
+      <div id="breadcrumbs" class="breadcrumbs" aria-label="Localização"></div>
+      <section id="view" tabindex="-1"></section>
+    </main>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
