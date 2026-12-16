@@ -23,9 +23,7 @@ Esta pasta registra o estudo de bancos relacionais desde a configuração do amb
 
 ## Avaliações e recuperação
 
-- [`SOMATIVA_1/`](./SOMATIVA_1/): Oficina de Veículos, correção, dicionário e scripts.
-- [`SOMATIVA_2/`](./SOMATIVA_2/): segunda atividade somativa.
-- [`SOMATIVA_03/`](./SOMATIVA_03/): modelo de entrega do Banco de Dados 360.
+- [`SOMATIVA/`](./SOMATIVA/): reúne a atividade da Oficina de Veículos, a segunda somativa e o modelo de entrega do Banco de Dados 360.
 - [`RECUPERATIVA/`](./RECUPERATIVA/): recuperação RetroGame, com roteiro em PDF e script SQL.
 
 ## Conceitos praticados
